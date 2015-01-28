@@ -1,5 +1,7 @@
 [WIP]
 
+OP_PUSH/POPFENV, 5.1-like function/chunk envs but more powerful
+===============================================================
 ```lua
 -- setfenv() sets the default env and overrides all entries on the env stack to point to it
 setfenv({print=print})
