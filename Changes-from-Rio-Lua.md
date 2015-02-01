@@ -20,3 +20,11 @@ print "normal stuff, again"
 ```
 
 Stack underflow and stack overflow both result in an error, but the raw operators can only be accessed via bytecode, so it's unlikely to happen. The environment stack gets cleared when the function exits.
+
+OP_ME
+=====
+Feature status: Done
+
+```lua
+@()
+```
